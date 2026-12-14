@@ -1,0 +1,2 @@
+# AdSense 核准後，將下面一行取消註解並填入你的發布商 ID：
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

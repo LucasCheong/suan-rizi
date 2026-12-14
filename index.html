@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日期計算器｜日期相差幾天、加減天數、年齡與工作日線上算－算日子</title>
+<meta name="description" content="免費線上日期計算器：兩個日期相差幾天、幾天後是幾號、實歲年齡計算、工作日天數（排除週末）、節日倒數日。免安裝、免註冊，打開就算。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="算日子－免費線上日期計算器">
+<meta property="og:description" content="日期相差、加減天數、年齡計算、工作日與倒數日，打開就算。">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='52' height='48' rx='8' fill='%23c8442c'/%3E%3Crect x='6' y='22' width='52' height='36' rx='6' fill='%23fffdf7'/%3E%3Crect x='16' y='4' width='6' height='12' rx='3' fill='%232b2620'/%3E%3Crect x='42' y='4' width='6' height='12' rx='3' fill='%232b2620'/%3E%3Ctext x='32' y='48' font-size='24' font-family='Georgia' font-weight='bold' text-anchor='middle' fill='%232b2620'%3E14%3C/text%3E%3C/svg%3E">
+<!-- AdSense：通過審核後，取消下面這行的註解並填入你的發布商 ID（ca-pub-XXXX）
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "算日子－日期計算器",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "zh-Hant",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
+  "description": "免費線上日期計算器：日期相差、加減天數、年齡計算、工作日天數與倒數日。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "兩個日期相差幾天怎麼算？",
+      "acceptedAnswer": { "@type": "Answer", "text": "用結束日期減去起始日期即可。例如 12 月 1 日到 12 月 14 日相差 13 天；若頭尾兩天都要算進去（例如請假天數），則是 14 天。本站的「日期相差」工具可勾選「包含結束日」自動加一天。" }
+    },
+    {
+      "@type": "Question",
+      "name": "100 天後是幾月幾號？",
+      "acceptedAnswer": { "@type": "Answer", "text": "在「日期加減」工具輸入起始日期，天數填 100，即可得到確切日期與星期。跨月、跨年與閏年都會自動處理，不需要自己數日子。" }
+    },
+    {
+      "@type": "Question",
+      "name": "實歲和虛歲差多少？",
+      "acceptedAnswer": { "@type": "Answer", "text": "實歲（週歲）從出生那天起算，每過一次生日加一歲；虛歲出生即算一歲，每到農曆新年再加一歲，所以虛歲通常比實歲大一到兩歲。本站的年齡計算器算的是實歲，並附上精確的「幾年幾月幾天」。" }
+    },
+    {
+      "@type": "Question",
+      "name": "工作日天數怎麼計算？",
+      "acceptedAnswer": { "@type": "Answer", "text": "工作日一般指週一到週五。本站的工作日計算會排除區間內所有週六與週日，但不含各國定假日與補班日；若要精確到假日，請再對照當地行事曆扣除。" }
+    },
+    {
+      "@type": "Question",
+      "name": "閏年對日期計算有影響嗎？",
+      "acceptedAnswer": { "@type": "Answer", "text": "有。閏年的 2 月有 29 天，全年 366 天。判斷規則是：年份能被 4 整除但不能被 100 整除，或能被 400 整除。本站全部工具都以實際日曆計算，閏年自動處理。" }
+    },
+    {
+      "@type": "Question",
+      "name": "這個網站需要註冊或安裝嗎？",
+      "acceptedAnswer": { "@type": "Answer", "text": "不用。所有計算都在你的瀏覽器裡完成，輸入的日期不會傳送到任何伺服器，也不需要註冊、下載或安裝任何東西。" }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="10" width="52" height="48" rx="8" fill="#c8442c"/><rect x="6" y="22" width="52" height="36" rx="6" fill="#fffdf7"/><rect x="16" y="4" width="6" height="12" rx="3" fill="#2b2620"/><rect x="42" y="4" width="6" height="12" rx="3" fill="#2b2620"/></svg>
+      算日子
+    </a>
+    <nav class="site-nav" aria-label="計算工具">
+      <a href="#diff">日期相差</a>
+      <a href="#add">日期加減</a>
+      <a href="#age">年齡</a>
+      <a href="#workdays">工作日</a>
+      <a href="#countdown">倒數日</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section id="diff" class="tool" aria-labelledby="diff-title">
+    <h1 id="diff-title">兩個日期相差幾天？</h1>
+    <p class="tool-sub">選好兩個日期，答案立刻出現。週數、含頭尾天數一併算給你。</p>
+    <div class="card">
+      <div class="fields">
+        <label class="field">起始日期
+          <input type="date" id="diff-start">
+        </label>
+        <label class="field">結束日期
+          <input type="date" id="diff-end">
+        </label>
+        <label class="check">
+          <input type="checkbox" id="diff-inclusive">
+          包含結束日（頭尾都算）
+        </label>
+      </div>
+      <div class="result" aria-live="polite">
+        <div class="result-main"><span id="diff-days" class="big">—</span><span class="unit">天</span></div>
+        <p id="diff-detail" class="result-detail"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 廣告版位 A：AdSense 核准後，移除 hidden 並放入廣告單元的 <ins class="adsbygoogle"> 程式碼 -->
+  <aside class="ad-slot" hidden aria-label="廣告"></aside>
+
+  <section id="add" class="tool" aria-labelledby="add-title">
+    <h2 id="add-title">幾天後／幾天前是幾號？</h2>
+    <p class="tool-sub">從某個日期出發，加上或減去年、月、天，跨月跨年閏年都自動處理。</p>
+    <div class="card">
+      <div class="fields">
+        <label class="field">起始日期
+          <input type="date" id="add-base">
+        </label>
+        <label class="field">方向
+          <select id="add-dir">
+            <option value="1">加上（之後）</option>
+            <option value="-1">減去（之前）</option>
+          </select>
+        </label>
+        <label class="field">年
+          <input type="number" id="add-years" value="0" min="0" max="9999" inputmode="numeric">
+        </label>
+        <label class="field">月
+          <input type="number" id="add-months" value="0" min="0" max="119988" inputmode="numeric">
+        </label>
+        <label class="field">天
+          <input type="number" id="add-days" value="30" min="0" max="3650000" inputmode="numeric">
+        </label>
+      </div>
+      <div class="result" aria-live="polite">
+        <div class="result-main result-date" id="add-result">—</div>
+        <p id="add-detail" class="result-detail"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="age" class="tool" aria-labelledby="age-title">
+    <h2 id="age-title">年齡計算器：現在幾歲幾個月幾天？</h2>
+    <p class="tool-sub">輸入出生日期，算出實歲、活過的總天數，以及下次生日倒數。</p>
+    <div class="card">
+      <div class="fields">
+        <label class="field">出生日期
+          <input type="date" id="age-birth">
+        </label>
+      </div>
+      <div class="result" aria-live="polite">
+        <div class="result-main result-date" id="age-result">請選擇出生日期</div>
+        <p id="age-detail" class="result-detail"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="workdays" class="tool" aria-labelledby="workdays-title">
+    <h2 id="workdays-title">工作日有幾天？</h2>
+    <p class="tool-sub">計算區間內的週一到週五天數（含起始日、不含結束日），自動排除週末。國定假日與補班日未列入，請再對照當地行事曆。</p>
+    <div class="card">
+      <div class="fields">
+        <label class="field">起始日期
+          <input type="date" id="wd-start">
+        </label>
+        <label class="field">結束日期
+          <input type="date" id="wd-end">
+        </label>
+      </div>
+      <div class="result" aria-live="polite">
+        <div class="result-main"><span id="wd-days" class="big">—</span><span class="unit">個工作日</span></div>
+        <p id="wd-detail" class="result-detail"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="countdown" class="tool" aria-labelledby="countdown-title">
+    <h2 id="countdown-title">倒數日：距離那天還有幾天？</h2>
+    <p class="tool-sub">畢業、旅行、發薪日、任何值得數的日子。也可以直接點下面的節日。</p>
+    <div class="card">
+      <div class="fields">
+        <label class="field">目標日期
+          <input type="date" id="cd-target">
+        </label>
+        <div class="chips" role="group" aria-label="常用節日">
+          <button type="button" class="chip" data-md="01-01">跨年</button>
+          <button type="button" class="chip" data-md="02-14">情人節</button>
+          <button type="button" class="chip" data-md="12-25">聖誕節</button>
+        </div>
+      </div>
+      <div class="result" aria-live="polite">
+        <div class="result-main"><span id="cd-days" class="big">—</span><span class="unit" id="cd-unit">天</span></div>
+        <p id="cd-detail" class="result-detail"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 廣告版位 B：AdSense 核准後，移除 hidden 並放入第二個廣告單元程式碼 -->
+  <aside class="ad-slot" hidden aria-label="廣告"></aside>
+
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">日期計算常見問題</h2>
+    <details>
+      <summary>兩個日期相差幾天怎麼算？</summary>
+      <p>用結束日期減去起始日期即可。例如 12 月 1 日到 12 月 14 日相差 13 天；若頭尾兩天都要算進去（例如請假天數），則是 14 天。上方的「日期相差」工具可勾選「包含結束日」自動加一天。</p>
+    </details>
+    <details>
+      <summary>100 天後是幾月幾號？</summary>
+      <p>在「日期加減」工具輸入起始日期，天數填 100，即可得到確切日期與星期。跨月、跨年與閏年都會自動處理，不需要自己數日子。</p>
+    </details>
+    <details>
+      <summary>實歲和虛歲差多少？</summary>
+      <p>實歲（週歲）從出生那天起算，每過一次生日加一歲；虛歲出生即算一歲，每到農曆新年再加一歲，所以虛歲通常比實歲大一到兩歲。本站的年齡計算器算的是實歲，並附上精確的「幾年幾月幾天」。</p>
+    </details>
+    <details>
+      <summary>工作日天數怎麼計算？</summary>
+      <p>工作日一般指週一到週五。本站的工作日計算會排除區間內所有週六與週日，但不含各國定假日與補班日；若要精確到假日，請再對照當地行事曆扣除。</p>
+    </details>
+    <details>
+      <summary>閏年對日期計算有影響嗎？</summary>
+      <p>有。閏年的 2 月有 29 天，全年 366 天。判斷規則是：年份能被 4 整除但不能被 100 整除，或能被 400 整除。本站全部工具都以實際日曆計算，閏年自動處理。</p>
+    </details>
+    <details>
+      <summary>這個網站需要註冊或安裝嗎？</summary>
+      <p>不用。所有計算都在你的瀏覽器裡完成，輸入的日期不會傳送到任何伺服器，也不需要註冊、下載或安裝任何東西。</p>
+    </details>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>算日子－免費線上日期計算器。計算結果以通用曆法為準，涉及法律、薪資或合約天數時，請以權責機關認定為準。</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
